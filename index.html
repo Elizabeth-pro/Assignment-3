@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Zambia</title>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">City View</a>
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#video">Video</a>
+        <a href="style.css"></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>Discover Beautiful Places</h1>
+        <p>A simple website made with HTML, CSS, and JavaScript. It has a navigation bar, slideshow, video section, and footer.</p>
+        <a class="button" href="#gallery">View Gallery</a>
+      </div>
+    </section>
+
+    <section id="gallery" class="container">
+      <h2>Photo Gallery</h2>
+      <p class="intro">Click the arrows or dots to change the image. The slideshow also changes automatically after five seconds.</p>
+      <div class="slider">
+        <img id="slideImage" src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1400&q=80" alt="City Skyline at Night">
+        <p class="caption" id="caption">Beautiful scenery</p>
+        <button class="slide-button" id="previous">&#10094;</button>
+        <button class="slide-button" id="next">&#10095;</button>
+      </div>
+      <div class="dots">
+        <button class="dot active" data-slide="0"></button>
+        <button class="dot" data-slide="1"></button>
+        <button class="dot" data-slide="2"></button>
+      </div>
+    </section>
+
+    <section id="video" class="video-section">
+      <div class="container video-grid">
+        <div>
+          <h2>Featured Video</h2>
+          <p>This area displays a video using the HTML video tag. Visitors can play, pause, change volume, and use full screen.</p>
+          <p>Later, you will replace this sample video with your own video from a <b>videos</b> folder.</p>
+        </div>
+        <video controls poster="poster.jpg">
+          <source src="videos/featured-video.mp4" type="video/mp4">
+          <video id="myVideo" controls poster="https://cdn.coverr.co/videos/coverr-aerial-view-of-a-green-mountain-1570/1080p.mp4" width="100%"></video>
+          Your browser does not support video.
+        </video>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Explore Zambia Website | Created with HTML, CSS and JavaScript</p>
+  </footer>
+</body>
+</html>
